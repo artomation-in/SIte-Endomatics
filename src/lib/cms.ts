@@ -61,7 +61,7 @@ const LOCAL_MDX_ARTICLES: MDXArticle[] = [
     readTime: '6 min read',
     image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=600&fit=crop&auto=format',
     content: `
-# Zero Leakage: Real-time Clinical-to-Billing Reconciliation
+## Zero Leakage: Real-time Clinical-to-Billing Reconciliation
 
 Traditional healthcare management systems operate on a delayed, disconnected architecture. Clinical charts, nursing logs, laboratory orders, and bedside medications reside in disconnected software silos, requiring intensive manual coding and retroactive billing audits. This structural delay accounts for an average of **3% to 8% in hospital revenue leakage** globally.
 
@@ -105,7 +105,7 @@ True clinical optimization is not just about digital screens; it is about absolu
     readTime: '5 min read',
     image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1200&h=600&fit=crop&auto=format',
     content: `
-# Surgical Throughput: Optimizing ER Flows with Dynamic Triage
+## Surgical Throughput: Optimizing ER Flows with Dynamic Triage
 
 Emergency departments are highly dynamic, non-linear environments. Patient arrival rates, acuity level mixes, and active bed availability fluctuate unpredictably. Traditional static triage protocols (e.g., paper-based emergency scales) fail to adapt to live hospital bottlenecks, resulting in increased wait times, physician burnout, and delayed clinical care.
 
@@ -135,7 +135,7 @@ By analyzing localized demographic trends, historical hospital intake vectors, a
     readTime: '4 min read',
     image: 'https://images.unsplash.com/photo-1585435557343-3b092031a831?w=1200&h=600&fit=crop&auto=format',
     content: `
-# Medication Safety Guard: Automated Cross-Verification
+## Medication Safety Guard: Automated Cross-Verification
 
 Electronic health records (EHRs) are valuable only if they proactively prevent harm. In high-volume wards, clinical staff face constant pressure, leading to an increased frequency of medical prescribing errors.
 
@@ -157,7 +157,7 @@ Through integrated safety loops, hospitals maintain impeccable patient protectio
     readTime: '8 min read',
     image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&h=600&fit=crop&auto=format',
     content: `
-# Selecting the Best Cloud-Based Hospital Management System Software
+## Selecting the Best Cloud-Based Hospital Management System Software
 
 As healthcare operations scale, hospital administrators must transition from archaic on-premise systems to secure, agile, and efficient **cloud-based hospital management system software (HMS)**. Operating an AI-powered cloud infrastructure ensures seamless communication across outpatient departments (OPD), inpatient departments (IPD), pharmacy channels, and surgical logistics.
 
@@ -188,7 +188,7 @@ Choosing a modern **clinic management system** built on native cloud technologie
     readTime: '7 min read',
     image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=600&fit=crop&auto=format',
     content: `
-# Modern Medical Billing and Coding Software in Healthcare
+## Modern Medical Billing and Coding Software in Healthcare
 
 In the current healthcare environment, maintaining a healthy financial baseline requires highly integrated **medical billing and coding software**. Traditional manual claims billing processes suffer from administrative delays, coding human errors, and high insurance rejection rates. 
 

@@ -50,6 +50,29 @@ export default function HomePage({ onOpenDemo, initialSection }: HomePageProps) 
             : "Cloud-based hospital management system (HMS) & medical billing software with zero revenue leakage, EHR unification, and 1-day deployment. Book a free demo."
         }
         path={isFeaturesPage ? "/features" : "/"}
+        jsonLd={
+          isFeaturesPage
+            ? {
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "WebPage",
+                    "name": "ENDOMATICS Features — Hospital Management Software Modules & Clinical AI",
+                    "url": "https://endomatics.com/features",
+                    "isPartOf": { "@id": "https://endomatics.com/#website" },
+                    "about": { "@id": "https://endomatics.com/#software" }
+                  },
+                  {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                      { "@type": "ListItem", "position": 1, "name": "ENDOMATICS", "item": "https://endomatics.com/" },
+                      { "@type": "ListItem", "position": 2, "name": "Features", "item": "https://endomatics.com/features" }
+                    ]
+                  }
+                ]
+              }
+            : undefined
+        }
       />
       <Hero onOpenDemo={onOpenDemo} />
       <StatsBar />

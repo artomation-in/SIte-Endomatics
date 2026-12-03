@@ -45,12 +45,25 @@ function stripRouteHeadTags(html) {
     .replace(/\s*<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/i, '');
 }
 
+function escapeAttr(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 function buildRouteHead(head, route) {
   const url = `${SITE_URL}${route === '/' ? '/' : route}`;
   const jsonLd = head && head.jsonLd ? JSON.stringify(head.jsonLd) : '';
   const ogType = route.startsWith('/insights/') ? 'article' : 'website';
-  const title = head?.title || 'Cloud-Based Hospital Management System & Medical Billing Software | ENDOMATICS';
-  const description = head?.description || 'Cloud-based hospital management system (HMS) & medical billing software with zero revenue leakage, EHR unification, and 14-day deployment.';
+  const title = escapeAttr(
+    head?.title || 'ENDOMATICS — AI Hospital Management System & Medical Billing Software (India)',
+  );
+  const description = escapeAttr(
+    head?.description ||
+    'AI-native cloud hospital management system (HMS) & medical billing software for India. ABDM & ABHA ready, NABH compliant, 0.00% revenue leakage, 1-day go-live.',
+  );
 
   return [
     `\n    <title>${title}</title>`,

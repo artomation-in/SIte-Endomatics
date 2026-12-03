@@ -10,6 +10,7 @@
     "prerender": "node scripts/prerender.mjs",
     "sitemap": "node scripts/generate-sitemap.mjs",
     "indexnow": "node scripts/indexnow-submit.mjs",
+    "seo:audit": "node scripts/seo-audit.mjs",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
   },

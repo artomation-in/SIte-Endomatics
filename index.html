@@ -50,6 +50,7 @@
 
     <!-- AI Context & Alternate Discovery Links -->
     <link rel="alternate" type="text/plain" href="https://endomatics.com/llms.txt" title="LLM Context" />
+    <link rel="alternate" type="text/plain" href="https://endomatics.com/llms-full.txt" title="Full LLM Context" />
     <link rel="alternate" type="text/plain" href="https://endomatics.com/ai.txt" title="AI Directives" />
 
     <!-- Webmaster Verification Placeholders (Replace content with your tokens when available) -->
@@ -70,7 +71,19 @@
           "description": "Cloud-based AI Hospital Management System (HMS) and medical billing software for clinics, hospitals, and healthcare networks in India and globally.",
           "disambiguatingDescription": "ENDOMATICS is an AI-native cloud Hospital Management System (HMS) and Revenue Cycle Management (RCM) SaaS platform, not a medical device or endoscopy hardware manufacturer.",
           "url": "https://endomatics.com",
+          "brand": {
+            "@type": "Brand",
+            "name": "ENDOMATICS"
+          },
+          "foundingLocation": {
+            "@type": "Country",
+            "name": "India"
+          },
           "logo": {
+            "@type": "ImageObject",
+            "url": "https://endomatics.com/favicon.svg"
+          },
+          "image": {
             "@type": "ImageObject",
             "url": "https://endomatics.com/og-image.svg",
             "width": "1200",
@@ -98,7 +111,8 @@
             "email": "connect@endomatics.com",
             "telephone": "+91-8555036954",
             "areaServed": "IN",
-            "availableLanguage": ["en", "hi"]
+            "availableLanguage": ["en", "hi"],
+            "url": "https://endomatics.com/hms-india"
           }
         },
         {
@@ -107,11 +121,16 @@
           "url": "https://endomatics.com/",
           "name": "ENDOMATICS",
           "alternateName": ["Endomatics", "Endomatics HMS", "Endomatics India"],
-          "description": "Cloud-based hospital management system (HMS) and medical billing software for hospitals, clinics, and healthcare networks.",
+          "description": "Cloud-based hospital management system (HMS) and medical billing software for hospitals, clinics, and healthcare networks in India.",
           "publisher": {
             "@id": "https://endomatics.com/#organization"
           },
-          "inLanguage": "en"
+          "inLanguage": ["en-IN", "en"],
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://endomatics.com/insights?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
         },
         {
           "@type": "WebPage",
@@ -140,10 +159,13 @@
           "name": "ENDOMATICS",
           "alternateName": "ENDOMATICS Cloud HMS & Medical Billing Software",
           "applicationCategory": "BusinessApplication, HealthApplication",
+          "applicationSubCategory": "Hospital Management System (HMS)",
           "operatingSystem": "Web-based (Cloud-Native B2B SaaS)",
+          "countriesSupported": "IN",
+          "availableOnDevice": "Desktop, Tablet, Mobile",
           "url": "https://endomatics.com/",
           "image": "https://endomatics.com/og-image.svg",
-          "description": "An intelligent, cloud-based Hospital Management System & Medical Billing Software that unifies OPD queues, IPD trackers, Emergency triage, and Revenue Cycle Management (RCM) into a single self-correcting clinical database.",
+          "description": "An intelligent, cloud-based Hospital Management System & Medical Billing Software for India that unifies OPD queues, IPD trackers, Emergency triage, ABDM/ABHA Health IDs, and Revenue Cycle Management (RCM) into a single self-correcting clinical database.",
           "publisher": {
             "@id": "https://endomatics.com/#organization"
           },
@@ -153,14 +175,24 @@
           "offers": {
             "@type": "Offer",
             "priceCurrency": "INR",
-            "description": "Enterprise quote based on active bed and facility volume"
+            "availability": "https://schema.org/InStock",
+            "areaServed": {
+              "@type": "Country",
+              "name": "India"
+            },
+            "description": "Enterprise quote in INR based on active bed and facility volume with 1-day go-live"
+          },
+          "potentialAction": {
+            "@type": "ScheduleAction",
+            "name": "Book ENDOMATICS Cloud HMS Demo",
+            "target": "https://endomatics.com/#cta"
           },
           "featureList": [
-            "Cloud-Based Hospital Management System Software features including OPD queue automation and vital telemetry.",
-            "Advanced Medical Billing and Coding Software with autonomous claim scrubbing (ICD-10/ICD-11 verification).",
-            "Comprehensive Revenue Cycle Management (RCM) software preventing clinic revenue leakage with 0.00% leakage rate.",
-            "Double-verification Medication Safety Guard integrated with electronic health record (EHR) systems.",
-            "Clinical database management with high-security HIPAA and SOC2 Type II compliance."
+            "ABDM M1/M2/M3 & ABHA Health ID Scan-and-Share OPD registration for Indian hospitals.",
+            "NABH-aligned clinical safety, medication double-verification, and DPDP Act 2023 audit logging.",
+            "GST, TPA Insurance, PM-JAY, CGHS & ECHS split medical billing with 0.00% revenue leakage.",
+            "Cloud-Based Hospital Management System Software with OPD queue automation, IPD bed heatmaps, and ER triage.",
+            "1-day zero-downtime deployment across clinics, nursing homes, and 500+ bed multi-specialty hospitals."
           ],
           "releaseNotes": "https://endomatics.com/features"
         },
