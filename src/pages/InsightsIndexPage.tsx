@@ -6,7 +6,7 @@ import {
   Clock,
   ArrowUpRight,
   Sparkles,
-  DollarSign,
+  IndianRupee,
   Activity,
   ShieldCheck,
   Server,
@@ -16,7 +16,7 @@ import { getMDXArticles, MDXArticle } from '../lib/cms';
 import { Seo } from '../lib/seo';
 
 const categoryConfig: Record<string, { icon: React.ElementType; color: string; bg: string }> = {
-  'Revenue Cycle Management': { icon: DollarSign, color: 'text-emerald-600', bg: 'bg-emerald-50' },
+  'Revenue Cycle Management': { icon: IndianRupee, color: 'text-emerald-600', bg: 'bg-emerald-50' },
   'Clinical Operations': { icon: Activity, color: 'text-steel-teal', bg: 'bg-steel-teal/[0.06]' },
   'Clinical Safety': { icon: ShieldCheck, color: 'text-rose-500', bg: 'bg-rose-50' },
   'Hospital Systems': { icon: Server, color: 'text-purple-600', bg: 'bg-purple-50' },

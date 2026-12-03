@@ -74,7 +74,7 @@ export default function Navbar({ onOpenDemo }: NavbarProps) {
           isScrolled ? 'pt-2.5' : 'pt-4'
         }`}
       >
-        {/* Left Architectural Island: Brand Wordmark + Live Cluster Pulse */}
+        {/* Brand Wordmark (clean, borderless, oversized editorial lockup) */}
         <button
           id="logo-wrap"
           type="button"
@@ -85,19 +85,19 @@ export default function Navbar({ onOpenDemo }: NavbarProps) {
               navigate('/');
             }
           }}
-          className={`pointer-events-auto flex items-center gap-3.5 px-4 py-2.5 rounded-2xl transition-all duration-300 cursor-pointer group focus:outline-none ${
+          className={`pointer-events-auto flex items-center gap-4 transition-all duration-300 cursor-pointer group focus:outline-none ${
             isScrolled
-              ? 'bg-white/92 backdrop-blur-xl border border-slate-200/85 shadow-[0_8px_24px_rgba(15,23,42,0.06)]'
-              : 'bg-white/80 backdrop-blur-md border border-slate-200/70 shadow-[0_2px_12px_rgba(15,23,42,0.03)]'
+              ? 'bg-white/85 backdrop-blur-md px-3.5 py-1.5 rounded-full'
+              : 'bg-transparent py-1'
           }`}
         >
           <img
             src="/brand/endomatics-wordmark.svg"
             alt="ENDOMATICS"
-            className="h-[16px] sm:h-[18px] w-auto block transition-opacity duration-200 group-hover:opacity-85"
+            className="h-[24px] sm:h-[28px] lg:h-[32px] w-auto block transition-all duration-300 group-hover:opacity-85 group-hover:scale-[1.015]"
           />
-          <span className="hidden lg:block w-px h-4 bg-slate-200" aria-hidden="true" />
-          <span className="hidden lg:inline-flex items-center gap-1.5 font-mono text-[9px] font-bold uppercase tracking-[0.14em] text-slate-500">
+          <span className="hidden lg:block w-px h-5 bg-slate-300/80" aria-hidden="true" />
+          <span className="hidden lg:inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-slate-600">
             <span className="w-1.5 h-1.5 rounded-full bg-clinical-mint animate-pulse" />
             Clinical OS
           </span>

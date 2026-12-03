@@ -47,7 +47,7 @@ export default function TermsPage() {
         <div className="font-sans text-sm sm:text-[15px] text-muted-grey leading-relaxed space-y-6">
           <section>
             <h2 className="font-display text-lg font-bold text-ink mb-2">1. Onboarding</h2>
-            <p>ENDOMATICS follows a structured three-phase onboarding pathway designed to reach full go-live in exactly 14 days: ward and department configuration, custom tariff mapping, and seamless legacy database migration with zero downtime for active wards.</p>
+            <p>ENDOMATICS follows a structured three-phase onboarding pathway designed to reach full go-live in 1 day: ward and department configuration, custom tariff mapping, and seamless legacy database migration with zero downtime for active wards.</p>
           </section>
           <section>
             <h2 className="font-display text-lg font-bold text-ink mb-2">2. Availability</h2>

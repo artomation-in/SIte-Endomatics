@@ -55,7 +55,7 @@ export default function AbdmIntegrationPage({ onOpenDemo }: AbdmIntegrationPageP
     <main className="pt-28 pb-20 bg-bg-light">
       <Seo
         title="ABDM & ABHA Compliant Hospital Software Integration (M1, M2, M3) | ENDOMATICS"
-        description="Complete ABDM & ABHA Health ID integration for Indian hospitals. Scan-and-Share OPD queues, FHIR record exchange, and NABH-aligned clinical workflows in 14 days."
+        description="Complete ABDM & ABHA Health ID integration for Indian hospitals. Scan-and-Share OPD queues, FHIR record exchange, and NABH-aligned clinical workflows in 1 day."
         path="/abdm-integration"
         jsonLd={jsonLd}
       />

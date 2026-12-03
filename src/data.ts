@@ -9,7 +9,7 @@ export const STATS_DATA: StatItem[] = [
   },
   {
     id: 'stat-admission',
-    value: 4,
+    value: 2,
     suffix: ' min',
     label: 'Average admission time',
   },
@@ -67,11 +67,11 @@ export const CORE_MODULES: CoreModuleItem[] = [
 ];
 
 export const BILLING_DETAILS: BillingDetail[] = [
-  { id: 'b-opd', label: 'OPD Consultation', amount: '$150.00', status: 'unified', color: '#26619C' },
-  { id: 'b-lab', label: 'Hematology Panel', amount: '$85.00', status: 'unified', color: '#26619C' },
-  { id: 'b-pharm', label: 'Ceftriaxone IV (2g)', amount: '$42.50', status: 'unified', color: '#26619C' },
-  { id: 'b-ipd', label: 'IPD Ward Bed (Room 402)', amount: '$600.00', status: 'unified', color: '#26619C' },
-  { id: 'b-emerg', label: 'Emergency Admission', amount: '$350.00', status: 'unified', color: '#26619C' },
+  { id: 'b-opd', label: 'OPD Consultation', amount: '₹800', status: 'unified', color: '#26619C' },
+  { id: 'b-lab', label: 'Hematology Panel', amount: '₹450', status: 'unified', color: '#26619C' },
+  { id: 'b-pharm', label: 'Ceftriaxone IV (2g)', amount: '₹250', status: 'unified', color: '#26619C' },
+  { id: 'b-ipd', label: 'IPD Ward Bed (Room 402)', amount: '₹3,500', status: 'unified', color: '#26619C' },
+  { id: 'b-emerg', label: 'Emergency Admission', amount: '₹1,500', status: 'unified', color: '#26619C' },
 ];
 
 export const PROCESS_STEPS: ProcessStep[] = [
@@ -90,7 +90,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
   {
     id: 'step-3',
     number: '03',
-    title: 'Go live in 14 days',
+    title: 'Go live in 1 day',
     description: 'Our rapid deployment team migrates legacy data and goes live with zero downtime for active wards.',
   },
 ];

@@ -47,7 +47,7 @@ export default function HomePage({ onOpenDemo, initialSection }: HomePageProps) 
         description={
           isFeaturesPage
             ? "Explore ENDOMATICS core modules: OPD queue optimization, IPD bed heatmaps, emergency triage, medication safety guards, and 0.00% revenue leakage billing."
-            : "Cloud-based hospital management system (HMS) & medical billing software with zero revenue leakage, EHR unification, and 14-day deployment. Book a free demo."
+            : "Cloud-based hospital management system (HMS) & medical billing software with zero revenue leakage, EHR unification, and 1-day deployment. Book a free demo."
         }
         path={isFeaturesPage ? "/features" : "/"}
       />

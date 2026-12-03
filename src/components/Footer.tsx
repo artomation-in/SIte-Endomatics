@@ -113,7 +113,7 @@ export default function Footer({ onOpenDemo }: FooterProps) {
                 onClick={() => goToSection('process')}
                 className="text-left text-slate-600 hover:text-steel-teal transition-colors cursor-pointer font-medium"
               >
-                14-Day Onboarding
+                1-Day Onboarding
               </button>
               <button
                 type="button"

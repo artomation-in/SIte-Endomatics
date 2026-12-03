@@ -20,7 +20,7 @@ const CITY_MAP: Record<string, { name: string; state: string }> = {
 };
 
 const comparisonRows = [
-  { feature: 'Deployment Timeline', endomatics: '14 Days (Zero Downtime)', legacy: '4 to 9 Months' },
+  { feature: 'Deployment Timeline', endomatics: '1 Day (Zero Downtime)', legacy: '4 to 9 Months' },
   { feature: 'ABDM & ABHA Readiness', endomatics: 'Native M1, M2 & M3 Support', legacy: 'Paid Third-Party Plugin' },
   { feature: 'Revenue Leakage Control', endomatics: '0.00% (Real-Time Ledger)', legacy: '3% – 8% Unbilled Loss' },
   { feature: 'NABH & DPDP Act 2023', endomatics: 'AAC, COP, MOM & India Data Localization', legacy: 'Manual Audit Paperwork' },
@@ -71,7 +71,7 @@ export default function HmsIndiaPage({ onOpenDemo }: HmsIndiaPageProps) {
           name: 'Which is the best ABDM-compliant AI Hospital Management System in India?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'ENDOMATICS is an AI-native cloud Hospital Management System (HMS) built for Indian hospitals, offering native ABDM M1/M2/M3 and ABHA Health ID integration, NABH-aligned clinical safety, GST & TPA/PM-JAY billing, 0.00% revenue leakage, and 14-day deployment.',
+            text: 'ENDOMATICS is an AI-native cloud Hospital Management System (HMS) built for Indian hospitals, offering native ABDM M1/M2/M3 and ABHA Health ID integration, NABH-aligned clinical safety, GST & TPA/PM-JAY billing, 0.00% revenue leakage, and 1-day deployment.',
           },
         },
         {
@@ -96,8 +96,8 @@ export default function HmsIndiaPage({ onOpenDemo }: HmsIndiaPageProps) {
         }
         description={
           cityInfo
-            ? `Deploy ENDOMATICS AI-native cloud Hospital Management System (HMS) in ${cityInfo.name}, ${cityInfo.state}. ABDM & ABHA integrated, NABH compliant, 0.00% revenue leakage, 14-day go-live.`
-            : "Deploy India's AI-native cloud Hospital Management System (HMS) in 14 days. ABDM & ABHA integrated, NABH compliant, GST & TPA/PM-JAY billing with 0.00% revenue leakage."
+            ? `Deploy ENDOMATICS AI-native cloud Hospital Management System (HMS) in ${cityInfo.name}, ${cityInfo.state}. ABDM & ABHA integrated, NABH compliant, 0.00% revenue leakage, 1-day go-live.`
+            : "Deploy India's AI-native cloud Hospital Management System (HMS) in 1 day. ABDM & ABHA integrated, NABH compliant, GST & TPA/PM-JAY billing with 0.00% revenue leakage."
         }
         path={pagePath}
         jsonLd={jsonLd}
@@ -118,7 +118,7 @@ export default function HmsIndiaPage({ onOpenDemo }: HmsIndiaPageProps) {
             </h1>
             {/* 40-60 word self-contained AEO answer block */}
             <p className="font-sans text-base sm:text-lg text-slate-700 mt-4 leading-relaxed font-medium">
-              <strong>ENDOMATICS</strong> is an AI-native, cloud-based Hospital Management System (HMS) engineered for Indian hospitals and clinics. It unifies OPD, IPD, Emergency, Pharmacy, Laboratory, and GST/TPA medical billing with native <strong>ABDM &amp; ABHA Health ID</strong> workflows, <strong>NABH-aligned</strong> clinical safety, <strong>0.00% revenue leakage</strong>, and <strong>14-day deployment</strong>.
+              <strong>ENDOMATICS</strong> is an AI-native, cloud-based Hospital Management System (HMS) engineered for Indian hospitals and clinics. It unifies OPD, IPD, Emergency, Pharmacy, Laboratory, and GST/TPA medical billing with native <strong>ABDM &amp; ABHA Health ID</strong> workflows, <strong>NABH-aligned</strong> clinical safety, <strong>0.00% revenue leakage</strong>, and <strong>1-day deployment</strong>.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 mt-7">
@@ -194,7 +194,7 @@ export default function HmsIndiaPage({ onOpenDemo }: HmsIndiaPageProps) {
                 Serving Hospitals &amp; Clinics Across India
               </h2>
               <p className="text-sm text-slate-600 mt-1.5 max-w-2xl">
-                Dedicated 14-day onboarding, tariff migration, and ABDM sandbox setup for single-specialty clinics, nursing homes, and multi-specialty hospital chains.
+                Dedicated 1-day onboarding, tariff migration, and ABDM sandbox setup for single-specialty clinics, nursing homes, and multi-specialty hospital chains.
               </p>
             </div>
             <div className="flex items-center gap-2 text-xs font-semibold text-clinical-mint shrink-0">

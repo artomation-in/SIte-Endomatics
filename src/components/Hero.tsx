@@ -4,7 +4,7 @@ import {
   Play,
   Shield,
   Activity,
-  DollarSign,
+  IndianRupee,
   Clock,
   X,
   Sparkles,
@@ -196,7 +196,7 @@ export default function Hero({ onOpenDemo }: HeroProps) {
             >
               {[
                 { value: '0.00%', label: 'Revenue Leakage' },
-                { value: '14 Days', label: 'Full Go-Live' },
+                { value: '1 Day', label: 'Full Go-Live' },
                 { value: '98.4%', label: 'Billing Accuracy' },
               ].map((stat) => (
                 <div key={stat.label}>
@@ -232,7 +232,7 @@ export default function Hero({ onOpenDemo }: HeroProps) {
                   Claim Scrub AI
                 </p>
                 <p className="font-display text-xs font-extrabold text-ink">
-                  99.4% Clean · <span className="text-clinical-mint">$0 Leakage</span>
+                  99.4% Clean · <span className="text-clinical-mint">₹0 Leakage</span>
                 </p>
               </div>
             </motion.div>
@@ -538,7 +538,7 @@ export default function Hero({ onOpenDemo }: HeroProps) {
                 </div>
                 <div className="bg-white/[0.04] border border-white/10 rounded-2xl p-4">
                   <div className="flex items-center gap-2 mb-2 text-clinical-mint font-mono text-xs uppercase font-semibold">
-                    <DollarSign className="h-4 w-4" />
+                    <IndianRupee className="h-4 w-4" />
                     <span>02 // Financial</span>
                   </div>
                   <p className="text-xs text-slate-300 leading-relaxed">

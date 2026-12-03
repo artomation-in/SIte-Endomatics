@@ -5,13 +5,13 @@ import { ChevronDown, ShieldCheck, Activity, Server, Pill, ArrowUpRight } from '
 
 const facts = [
   { label: 'Billing Accuracy', value: '98.4%' },
-  { label: 'Admission Time', value: '4 min' },
+  { label: 'Admission Time', value: '2 min' },
   { label: 'Discharge Speed', value: '3.2x' },
   { label: 'Revenue Leakage', value: '0.00%' },
   { label: 'ER Wait Saved', value: '14 min' },
   { label: 'ICU Handover', value: '<2s' },
   { label: 'Stock Assurance', value: '99.9%' },
-  { label: 'Go-Live Speed', value: '14 days' },
+  { label: 'Go-Live Speed', value: '1 day' },
 ];
 
 const capabilities = [
@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: 'How long does it take to implement ENDOMATICS in a healthcare facility?',
-    a: 'ENDOMATICS features a highly structured onboarding and implementation pathway completed in exactly 14 days, split across three phases (Ward and Department setup, Custom Tariff mapping, and seamless Database migration) ensuring zero patient workflow disruption.',
+    a: 'ENDOMATICS features a highly structured onboarding and implementation pathway completed in 1 day, split across three phases (Ward and Department setup, Custom Tariff mapping, and seamless Database migration) ensuring zero patient workflow disruption.',
   },
   {
     q: 'Is ENDOMATICS compliant with patient privacy laws and clinical guidelines?',
@@ -148,8 +148,8 @@ export default function SeoContentSection() {
                   <div
                     key={faq.q}
                     className={`rounded-2xl border transition-all duration-200 overflow-hidden ${isOpen
-                        ? 'bg-white border-steel-teal/25 shadow-[0_6px_20px_rgba(38,97,156,0.06)]'
-                        : 'bg-bg-light/60 border-slate-200/75 hover:bg-white'
+                      ? 'bg-white border-steel-teal/25 shadow-[0_6px_20px_rgba(38,97,156,0.06)]'
+                      : 'bg-bg-light/60 border-slate-200/75 hover:bg-white'
                       }`}
                     itemScope
                     itemProp="mainEntity"

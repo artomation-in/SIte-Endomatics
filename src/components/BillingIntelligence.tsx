@@ -129,7 +129,7 @@ export default function BillingIntelligence() {
                 <div className="flex items-baseline gap-2">
                   <span className="text-xs text-muted-grey font-medium">Total Reconciled</span>
                   <span className="font-display text-xl font-extrabold text-steel-teal tabular-nums">
-                    $1,227.50
+                    ₹6,500
                   </span>
                 </div>
               </div>

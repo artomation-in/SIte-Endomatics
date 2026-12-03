@@ -1,11 +1,11 @@
 import { createClient } from '@sanity/client';
 import { StatItem, CoreModuleItem, ProcessStep, TestimonialItem, BillingDetail } from '../types';
-import { 
-  STATS_DATA, 
-  CORE_MODULES, 
-  BILLING_DETAILS, 
-  PROCESS_STEPS, 
-  TESTIMONIALS 
+import {
+  STATS_DATA,
+  CORE_MODULES,
+  BILLING_DETAILS,
+  PROCESS_STEPS,
+  TESTIMONIALS
 } from '../data';
 
 // Fetch credentials from Vite environment variables safely
@@ -117,7 +117,7 @@ The ENDOMATICS Emergency Triage Engine acts as an adaptive router:
 
 | Metric | Legacy HMS | ENDOMATICS HMS | Improvement |
 | :--- | :--- | :--- | :--- |
-| **Admission Intake** | 12 minutes | **4 minutes** | **3x Faster** |
+| **Admission Intake** | 12 minutes | **2 minutes** | **6x Faster** |
 | **Critical Triage Routing** | 22 minutes | **8 minutes** | **14 min saved** |
 | **ICU Bed Forecasting** | Retroactive | **72h Predictive** | **Proactive Prep** |
 
@@ -236,7 +236,7 @@ ENDOMATICS connects **OPD, IPD, Pharmacy, Laboratory, and Billing** on one atomi
     slug: 'abdm-nabh-digital-readiness-checklist-india',
     title: 'ABDM & NABH Digital Readiness Checklist for 50–500 Bed Hospitals in India',
     category: 'Clinical Operations',
-    summary: 'Step-by-step technical guide to implementing ABHA Health ID Scan-and-Share, M1/M2/M3 FHIR exchange, and NABH-aligned clinical safety workflows in 14 days.',
+    summary: 'Step-by-step technical guide to implementing ABHA Health ID Scan-and-Share, M1/M2/M3 FHIR exchange, and NABH-aligned clinical safety workflows in 1 day.',
     publishedAt: 'November 25, 2026',
     readTime: '6 min read',
     image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&h=600&fit=crop&auto=format',
@@ -250,7 +250,7 @@ ENDOMATICS connects **OPD, IPD, Pharmacy, Laboratory, and Billing** on one atomi
 ## 2. NABH-Aligned Clinical Safety Inside ENDOMATICS
 - **Medication Safety Guard**: Cross-checks every prescription against patient allergy profiles and live pharmacy batch expiry dates.
 - **Under 2s ICU Shift Handovers**: Generates standardized, peer-reviewed nursing and physician handover logs with complete audit trails.
-- **14-Day Zero-Downtime Go-Live**: Migrates legacy hospital databases, tariffs, and ward maps in three structured phases.
+- **1-Day Zero-Downtime Go-Live**: Migrates legacy hospital databases, tariffs, and ward maps in three structured phases.
 `
   }
 ];

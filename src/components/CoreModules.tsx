@@ -4,7 +4,7 @@ import {
   Sparkles,
   Pill,
   TrendingUp,
-  DollarSign,
+  IndianRupee,
   FileText,
   Layers,
   ChevronLeft,
@@ -61,7 +61,7 @@ const aiFeatures = [
     tags: ['Auto Charge Capture', 'EHR-to-CPT', 'Audit Ledger'],
     description:
       'Tracks administered drugs, lab panels, and bed-hours, reconciling clinical logs directly with billing ledgers.',
-    icon: DollarSign,
+    icon: IndianRupee,
   },
   {
     id: 'ai-handover',
@@ -259,15 +259,15 @@ function CapacityScreen() {
 
 function BillingScreen() {
   const charges = [
-    { item: 'OPD Consultation', source: 'EHR', amount: '$150.00' },
-    { item: 'Hematology Panel', source: 'LIS', amount: '$85.00' },
-    { item: 'Ceftriaxone IV (2g)', source: 'Rx', amount: '$42.50' },
-    { item: 'IPD Bed — Room 402', source: 'ADT', amount: '$600.00' },
+    { item: 'OPD Consultation', source: 'EHR', amount: '₹800' },
+    { item: 'Hematology Panel', source: 'LIS', amount: '₹450' },
+    { item: 'Ceftriaxone IV (2g)', source: 'Rx', amount: '₹250' },
+    { item: 'IPD Bed — Room 402', source: 'ADT', amount: '₹3,500' },
   ];
   return (
     <div className="space-y-2.5">
       <span className="font-mono text-[10px] text-ink font-bold uppercase tracking-wider flex items-center gap-1.5">
-        <DollarSign className="w-4 h-4 text-steel-teal" />
+        <IndianRupee className="w-4 h-4 text-steel-teal" />
         Auto-Captured Charges
       </span>
       <div className="bg-bg-light/70 rounded-2xl border border-slate-200/70 p-3 space-y-1.5">
@@ -291,7 +291,7 @@ function BillingScreen() {
           <p className="text-[9px] font-mono text-clinical-mint font-bold uppercase tracking-wider">Leakage Audit</p>
           <p className="text-xs text-ink/85 font-medium">2 unlogged bed-hours recovered</p>
         </div>
-        <span className="font-display text-base font-extrabold text-steel-teal">+$200.00</span>
+        <span className="font-display text-base font-extrabold text-steel-teal">+₹1,200</span>
       </div>
     </div>
   );

@@ -5,7 +5,7 @@ import {
   Stethoscope,
   Pill,
   FlaskConical,
-  DollarSign,
+  IndianRupee,
   BarChart3,
   Sparkles,
   ShieldCheck,
@@ -79,7 +79,7 @@ const modules: ModuleScreen[] = [
     id: 'billing',
     label: 'Billing',
     fullTitle: 'RCM & Claim Scrubber',
-    icon: DollarSign,
+    icon: IndianRupee,
     subtitle: 'Real-time charge capture, CPT coding, and zero-leakage auditing',
     aiCapabilities: [
       { title: 'Auto Charge Capture', summary: 'Maps clinical events, drugs, and bed-hours directly to ledger.' },
@@ -404,10 +404,10 @@ function LaboratoryApp() {
 /* ─── 5. Billing: Realistic RCM Ledger & Claim Scrubber ────────────────── */
 function BillingApp() {
   const items = [
-    { code: '99214', service: 'OPD Consultation — Dr. Rao', source: 'EHR', amount: '$150.00' },
-    { code: '85025', service: 'Hematology Panel (CBC)', source: 'LIS', amount: '$85.00' },
-    { code: 'J0696', service: 'Ceftriaxone IV (2g)', source: 'Pharmacy', amount: '$42.50' },
-    { code: '0120', service: 'IPD Ward Bed — Room 402 (6h)', source: 'ADT', amount: '$600.00' },
+    { code: '99214', service: 'OPD Consultation — Dr. Rao', source: 'EHR', amount: '₹800' },
+    { code: '85025', service: 'Hematology Panel (CBC)', source: 'LIS', amount: '₹450' },
+    { code: 'J0696', service: 'Ceftriaxone IV (2g)', source: 'Pharmacy', amount: '₹250' },
+    { code: '0120', service: 'IPD Ward Bed — Room 402 (6h)', source: 'ADT', amount: '₹3,500' },
   ];
 
   return (
@@ -415,7 +415,7 @@ function BillingApp() {
       <div className="grid grid-cols-3 gap-3">
         <div className="rounded-xl bg-bg-light border border-slate-200/70 p-3">
           <p className="text-[11px] text-muted-grey">Today&apos;s Captured</p>
-          <p className="font-display text-lg font-extrabold text-ink mt-0.5">$48,250</p>
+          <p className="font-display text-lg font-extrabold text-ink mt-0.5">₹14,85,200</p>
         </div>
         <div className="rounded-xl bg-bg-light border border-slate-200/70 p-3">
           <p className="text-[11px] text-muted-grey">Clean Claim Rate</p>
@@ -451,7 +451,7 @@ function BillingApp() {
           <FileCheck2 className="w-4 h-4 text-steel-teal" />
           Recovered 2 unlogged bed-hours on Room 402
         </span>
-        <strong className="font-mono text-steel-teal">+$200.00</strong>
+        <strong className="font-mono text-steel-teal">+₹1,200</strong>
       </div>
     </div>
   );
@@ -466,7 +466,7 @@ function AnalyticsApp() {
           { label: 'Avg Stay', value: '3.2d', delta: '-0.4d' },
           { label: 'Bed Turnover', value: '94%', delta: '+2.1%' },
           { label: 'OPD Wait', value: '6m', delta: '-3m' },
-          { label: 'Rev / Bed', value: '$1,840', delta: '+8%' },
+          { label: 'Rev / Bed', value: '₹8,400', delta: '+8%' },
         ].map((k) => (
           <div key={k.label} className="rounded-xl bg-bg-light border border-slate-200/70 p-3">
             <p className="text-[11px] text-muted-grey">{k.label}</p>

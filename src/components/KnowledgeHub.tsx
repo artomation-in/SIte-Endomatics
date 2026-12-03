@@ -5,7 +5,7 @@ import {
   BookOpen,
   Clock,
   ArrowUpRight,
-  DollarSign,
+  IndianRupee,
   Activity,
   ShieldCheck,
   Server,
@@ -15,7 +15,7 @@ import { getMDXArticles, MDXArticle } from '../lib/cms';
 import { ClinicalReveal } from './motion/ClinicalMotion';
 
 const categoryConfig: Record<string, { icon: React.ElementType; color: string; bg: string }> = {
-  'Revenue Cycle Management': { icon: DollarSign, color: 'text-clinical-mint', bg: 'bg-clinical-mint/10' },
+  'Revenue Cycle Management': { icon: IndianRupee, color: 'text-clinical-mint', bg: 'bg-clinical-mint/10' },
   'Clinical Operations': { icon: Activity, color: 'text-steel-teal', bg: 'bg-surface-tonal' },
   'Clinical Safety': { icon: ShieldCheck, color: 'text-rose-600', bg: 'bg-rose-50' },
   'Hospital Systems': { icon: Server, color: 'text-purple-600', bg: 'bg-purple-50' },

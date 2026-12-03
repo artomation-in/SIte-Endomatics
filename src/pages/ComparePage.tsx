@@ -22,7 +22,7 @@ const comparisonMatrix = [
   },
   {
     dimension: 'Go-Live Deployment Speed',
-    endomatics: '14 Days (Zero ward downtime)',
+    endomatics: '1 Day (Zero ward downtime)',
     cloudHms: '4 – 8 Weeks',
     legacyHis: '4 – 9 Months',
   },
@@ -65,7 +65,7 @@ export default function ComparePage({ onOpenDemo }: ComparePageProps) {
           name: 'How does ENDOMATICS compare to Practo Insta, MocDoc, KareXpert, and Medinous in India?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Unlike traditional cloud HMS tools (Practo Insta, MocDoc) or legacy on-premise HIS (Medinous), ENDOMATICS is AI-native from the ground up—combining Queue AI, Ambient SOAP Scribing, Medication Safety Guard, 72h capacity forecasting, and a 0.00% leakage real-time billing ledger with 14-day deployment and native ABDM/NABH/DPDP Act 2023 compliance.',
+            text: 'Unlike traditional cloud HMS tools (Practo Insta, MocDoc) or legacy on-premise HIS (Medinous), ENDOMATICS is AI-native from the ground up—combining Queue AI, Ambient SOAP Scribing, Medication Safety Guard, 72h capacity forecasting, and a 0.00% leakage real-time billing ledger with 1-day deployment and native ABDM/NABH/DPDP Act 2023 compliance.',
           },
         },
       ],
@@ -92,7 +92,7 @@ export default function ComparePage({ onOpenDemo }: ComparePageProps) {
               AI-Native HMS vs. Traditional Indian Hospital Software
             </h1>
             <p className="font-sans text-base sm:text-lg text-slate-700 mt-4 leading-relaxed font-medium">
-              While legacy HIS and first-generation cloud HMS platforms digitize paper forms, <strong>ENDOMATICS</strong> embeds autonomous AI across triage, charting, pharmacy safety, and TPA/PM-JAY billing—delivering <strong>0.00% revenue leakage</strong> and <strong>14-day deployment</strong> with native ABDM, NABH, and DPDP Act 2023 compliance.
+              While legacy HIS and first-generation cloud HMS platforms digitize paper forms, <strong>ENDOMATICS</strong> embeds autonomous AI across triage, charting, pharmacy safety, and TPA/PM-JAY billing—delivering <strong>0.00% revenue leakage</strong> and <strong>1-day deployment</strong> with native ABDM, NABH, and DPDP Act 2023 compliance.
             </p>
           </div>
         </section>
